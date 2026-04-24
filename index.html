@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lighthouse Interactivo</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Lighthouse & PageSpeed Insights</h1>
+<p>Métricas, lectura y optimización web moderna</p>
+</header>
+
+<nav>
+<button onclick="show(event,'inicio')" class="active">Inicio</button>
+<button onclick="show(event,'metricas')">Métricas</button>
+<button onclick="show(event,'performance')">Performance</button>
+<button onclick="show(event,'access')">Accesibilidad</button>
+<button onclick="show(event,'seo')">SEO</button>
+<button onclick="show(event,'uso')">Uso</button>
+<button onclick="show(event,'conclusion')">Conclusión</button>
+<button onclick="show(event,'citados')">Citados</button>
+</nav>
+
+
+<!-- INICIO -->
+<section id="inicio" class="section active">
+<div class="card">
+
+<h2>Lighthouse vs PageSpeed Insights</h2>
+
+<p>
+Estas herramientas permiten evaluar velocidad,
+SEO técnico y accesibilidad.
+</p>
+
+<img class="hero-img"
+src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1600&q=80">
+
+<div class="grid-images">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+</div>
+
+</div>
+</section>
+
+
+<!-- METRICAS -->
+<section id="metricas" class="section">
+<div class="card">
+
+<h2>Puntuaciones</h2>
+
+<table class="tabla">
+<tr>
+<th>Puntuación</th>
+<th>Estado</th>
+</tr>
+
+<tr>
+<td>0-49</td>
+<td class="bad">Malo</td>
+</tr>
+
+<tr>
+<td>50-89</td>
+<td class="mid">Mejorable</td>
+</tr>
+
+<tr>
+<td>90-100</td>
+<td class="good">Óptimo</td>
+</tr>
+</table>
+
+</div>
+</section>
+
+
+<!-- PERFORMANCE -->
+<section id="performance" class="section">
+<div class="card">
+
+<h2>Performance</h2>
+
+<ul>
+<li>Optimizar imágenes</li>
+<li>Reducir JS y CSS</li>
+<li>Lazy loading</li>
+<li>Reducir CLS</li>
+</ul>
+
+</div>
+</section>
+
+
+<!-- ACCESIBILIDAD -->
+<section id="access" class="section">
+<div class="card">
+
+<h2>Accesibilidad</h2>
+
+<ul>
+<li>Texto alternativo</li>
+<li>Buen contraste</li>
+<li>HTML semántico</li>
+</ul>
+
+</div>
+</section>
+
+
+<!-- SEO -->
+<section id="seo" class="section">
+<div class="card">
+
+<h2>SEO Técnico</h2>
+
+<ul>
+<li>Meta tags</li>
+<li>Encabezados correctos</li>
+<li>Enlaces rastreables</li>
+</ul>
+
+</div>
+</section>
+
+
+<!-- USO -->
+<section id="uso" class="section">
+<div class="card">
+
+<h2>Uso de resultados</h2>
+
+<ul>
+<li>&lt;50 prioridad alta</li>
+<li>50–89 mejoras progresivas</li>
+<li>90+ nivel óptimo</li>
+</ul>
+
+</div>
+</section>
+
+
+<!-- CONCLUSION -->
+<section id="conclusion" class="section">
+<div class="card">
+
+<h2>Conclusión</h2>
+
+<p>
+Optimizar una web mejora velocidad,
+SEO y experiencia del usuario.
+</p>
+
+</div>
+</section>
+
+
+<!-- CITADOS -->
+<section id="citados" class="section">
+<div class="card">
+
+<h2>Referencias</h2>
+
+<a href="#">Oksyuta & Arapov</a><br>
+<a href="#">Muna et al</a><br>
+<a href="#">Vasilijević et al</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Web Interactiva
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
